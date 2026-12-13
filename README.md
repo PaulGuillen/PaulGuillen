@@ -129,7 +129,7 @@ Practice arithmetic skills with interactive mathematics challenges.
 
 <strong>News & Citizen Information</strong>
 
-Stay informed with national and international news, exchange rates, and emergency services.
+Stay informed with national news, exchange rates, and emergency services.
 
 <a href="https://play.google.com/store/apps/details?id=com.devpaul.infographic">
   <img
@@ -144,7 +144,6 @@ Stay informed with national and international news, exchange rates, and emergenc
 </table>
 
 ---
-
 
 ## 🛠️ Languages and Tools
 
