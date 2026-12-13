@@ -30,12 +30,13 @@ I have experience developing mobile solutions for **banking, telecommunications,
 
 ---
 
+
 ## 📱 Featured Projects
 
 <table>
 <tr>
 
-<td align="center" valign="top" width="33%">
+<td align="center" valign="top" width="25%">
 
 <h3>📄 CV Free</h3>
 
@@ -43,24 +44,51 @@ I have experience developing mobile solutions for **banking, telecommunications,
   <img
     src="https://github.com/user-attachments/assets/b04a33f4-0129-44d6-a203-2e03b5ee1f6c"
     width="120"
+    height="120"
     alt="CV Free"
   />
 </p>
 
 <strong>Professional Resume Builder</strong>
 
-Professional resumes with modern templates and export them to PDF.
+Create professional resumes with modern templates and export them to PDF.
 
 <a href="https://play.google.com/store/apps/details?id=com.devpaul.cvfree">
   <img
     src="https://img.shields.io/badge/Google_Play-View_App-01875F?style=for-the-badge&logo=googleplay&logoColor=white"
-    alt="Find CV Free on Google Play"
+    alt="CV Free on Google Play"
   />
 </a>
 
 </td>
 
-<td align="center" valign="top" width="33%">
+<td align="center" valign="top" width="25%">
+
+<h3>💳 PagoControl</h3>
+
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/PaulGuillen/PagoControl/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp"
+    width="120"
+    height="120"
+    alt="PagoControl"
+  />
+</p>
+
+<strong>Smart Payment Tracker</strong>
+
+Track digital wallet payments, manage expenses, and monitor your finances.
+
+<a href="https://play.google.com/store/apps/details?id=com.devpaul.pagocontrol">
+  <img
+    src="https://img.shields.io/badge/Google_Play-View_App-01875F?style=for-the-badge&logo=googleplay&logoColor=white"
+    alt="PagoControl on Google Play"
+  />
+</a>
+
+</td>
+
+<td align="center" valign="top" width="25%">
 
 <h3>🎮 Math Game</h3>
 
@@ -77,17 +105,16 @@ Professional resumes with modern templates and export them to PDF.
 
 Practice arithmetic skills with interactive mathematics challenges.
 
-
 <a href="https://play.google.com/store/apps/details?id=devpaul.business.piensarapido">
   <img
     src="https://img.shields.io/badge/Google_Play-View_App-01875F?style=for-the-badge&logo=googleplay&logoColor=white"
-    alt="Find Math Game on Google Play"
+    alt="Math Game on Google Play"
   />
 </a>
 
 </td>
 
-<td align="center" valign="top" width="33%">
+<td align="center" valign="top" width="25%">
 
 <h3>🇵🇪 Info Perú</h3>
 
@@ -100,9 +127,9 @@ Practice arithmetic skills with interactive mathematics challenges.
   />
 </p>
 
-<strong>Info Perú Android App</strong>
+<strong>News & Citizen Information</strong>
 
-An Android application published on Google Play.
+Stay informed with national and international news, exchange rates, and emergency services.
 
 <a href="https://play.google.com/store/apps/details?id=com.devpaul.infographic">
   <img
@@ -117,6 +144,7 @@ An Android application published on Google Play.
 </table>
 
 ---
+
 
 ## 🛠️ Languages and Tools
 
